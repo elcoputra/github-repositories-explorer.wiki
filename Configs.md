@@ -4,6 +4,26 @@
 
 - added `vanillaExtractPlugin()` plugin vite for using vanilla-extract
 - added `base: "/GitHub-repositories-explorer/"` for github pages or subdirectory server, delete it or change to your repo name after for or subdirectory server
+- add config for alias import
+```typescript
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
+```
+
+## Typescript Config
+- add config for alias import
+```json
+"compilerOptions": {
+   "paths": {
+     "@/*": [
+       "./src"
+     ]
+   }
+ }
+```
 
 ## env
 
