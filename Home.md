@@ -1,10 +1,10 @@
-# Github Repositories Explorer
-
 <div align="center">
 
 [![View site - GH Pages](https://img.shields.io/badge/View_site-GH_Pages-2ea44f?style=for-the-badge)](https://elcoputra.github.io/GitHub-repositories-explorer/)
 
 </div>
+
+<div align="center">
 
 [![elcoputra - GitHub-repositories-explorer](https://img.shields.io/static/v1?label=elcoputra&message=GitHub-repositories-explorer&color=blue&logo=github)](https://github.com/elcoputra/GitHub-repositories-explorer "Go to GitHub repo")
 [![stars - GitHub-repositories-explorer](https://img.shields.io/github/stars/elcoputra/GitHub-repositories-explorer?style=social)](https://github.com/elcoputra/GitHub-repositories-explorer)
@@ -17,7 +17,7 @@
 
 Submission Task for [PT Atask Teknologi Internasional](https://www.atask.id/)
 
-# Table of content
+</div>
 
 # Stacks
 
