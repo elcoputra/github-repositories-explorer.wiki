@@ -17,9 +17,10 @@
 - add config for alias import
 ```json
 "compilerOptions": {
+   "baseUrl": "./src",
    "paths": {
      "@/*": [
-       "./src"
+       "./*"
      ]
    }
  }
