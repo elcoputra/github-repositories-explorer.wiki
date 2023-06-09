@@ -12,6 +12,26 @@
     },
   },
 ```
+- config test for vitetest
+> - setup for global vitest, can use describe, it , etc without importing vitest
+> - set test environtement to jsdom, required for test element and for react-testing-library
+> - enable css procesinng
+> - set coverage check to instanbul
+```typescript
+  test: {
+    globals: true,
+    environment: "jsdom",
+    setupFiles: "./src/test/setup.ts",
+    // you might want to disable it, if you don't have tests that rely on CSS
+    // since parsing CSS is slow
+    css: true,
+    coverage: {
+      provider: "istanbul", // or 'v8'
+    },
+  },
+```
+***
+
 
 ## Typescript Config
 - add config for alias import
@@ -24,6 +44,13 @@
      ]
    }
  }
+
+```
+- add type declaration global for vitest
+```json
+    "types": [
+      "vitest/globals"
+    ]
 ```
 
 ## env
