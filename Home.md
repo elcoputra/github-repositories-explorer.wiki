@@ -80,3 +80,9 @@ npm run preview
 
 </br>
 </br>
+
+## ENV
+
+```data
+VITE_GITHUB_TOKEN=GITHUB-TOKEN
+```
